@@ -1,6 +1,44 @@
 {
   "releases": [
     {
+      "tag": "v2.1.6",
+      "date": "2026-11-20",
+      "assets": [
+        {
+          "name": "latest-mac.yml",
+          "count": 1985
+        },
+        {
+          "name": "latest.yml",
+          "count": 190
+        },
+        {
+          "name": "Pip-Job-Search-2.1.6-arm64.zip",
+          "count": 49
+        },
+        {
+          "name": "Pip-Job-Search-2.1.6-arm64.zip.blockmap",
+          "count": 44
+        },
+        {
+          "name": "Pip-Job-Search-2.1.6-Setup.exe",
+          "count": 5
+        },
+        {
+          "name": "Pip-Job-Search-2.1.6-Setup.exe.blockmap",
+          "count": 6
+        },
+        {
+          "name": "Pip-Job-Search-mac.dmg",
+          "count": 26
+        },
+        {
+          "name": "Pip-Job-Search-Windows-Setup.exe",
+          "count": 1
+        }
+      ]
+    },
+    {
       "tag": "v2.1.5",
       "date": "2026-11-17",
       "assets": [
